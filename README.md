@@ -20,15 +20,17 @@ Salida: la fecha límite y el retraso con la mora se ven en las etiquetas. Tambi
 Caso de prueba: Marta Lopez, código 1001, libro Logica, fecha 01/12/2026, 3 días, devuelto el 08/12/2026. La fecha límite es el 04/12/2026, el retraso es de 4 días y la mora es de RD$100.00.
 
 # Capturas
-![imagen alt](https://github.com/dinamic8228-hash/eliminar1/blob/ffa9fe81e448d001b471071d39784adfc84bed4e/imagen_2026-12-10_174835573.png)
+![imagen alt](https://github.com/dinamic8228-hash/-Flujo-de-control-parte-3/blob/7a0dd16e9041efc0713ee4f103591f2110a7ad32/imagen_2026-12-10_231952424.png)
 
-![imagen alt](https://github.com/dinamic8228-hash/eliminar1/blob/ffa9fe81e448d001b471071d39784adfc84bed4e/imagen_2026-12-10_174845752.png)
+![imagen alt](https://github.com/dinamic8228-hash/-Flujo-de-control-parte-3/blob/7a0dd16e9041efc0713ee4f103591f2110a7ad32/imagen_2026-12-10_232006367.png)
 
-![imagen alt](https://github.com/dinamic8228-hash/eliminar1/blob/ffa9fe81e448d001b471071d39784adfc84bed4e/imagen_2026-12-10_174857966.png)
+![imagen alt](https://github.com/dinamic8228-hash/-Flujo-de-control-parte-3/blob/7a0dd16e9041efc0713ee4f103591f2110a7ad32/imagen_2026-12-10_232018352.png)
 
-![imagen alt](https://github.com/dinamic8228-hash/eliminar1/blob/ffa9fe81e448d001b471071d39784adfc84bed4e/imagen_2026-12-10_174906408.png)
+![imagen alt](https://github.com/dinamic8228-hash/-Flujo-de-control-parte-3/blob/7a0dd16e9041efc0713ee4f103591f2110a7ad32/imagen_2026-12-10_232030987.png)
 
-![imagen alt](https://github.com/dinamic8228-hash/eliminar1/blob/ffa9fe81e448d001b471071d39784adfc84bed4e/imagen_2026-12-10_174915331.png)
+![imagen alt](https://github.com/dinamic8228-hash/-Flujo-de-control-parte-3/blob/7a0dd16e9041efc0713ee4f103591f2110a7ad32/imagen_2026-12-10_232040079.png)
 
-![imagen alt](https://github.com/dinamic8228-hash/eliminar1/blob/ffa9fe81e448d001b471071d39784adfc84bed4e/imagen_2026-12-10_174927436.png)
+![imagen alt](https://github.com/dinamic8228-hash/-Flujo-de-control-parte-3/blob/7a0dd16e9041efc0713ee4f103591f2110a7ad32/imagen_2026-12-10_232048991.png)
+
+![imagen alt](https://github.com/dinamic8228-hash/-Flujo-de-control-parte-3/blob/7a0dd16e9041efc0713ee4f103591f2110a7ad32/imagen_2026-12-10_232057117.png)
 
